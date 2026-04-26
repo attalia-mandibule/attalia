@@ -1,0 +1,112 @@
+/* ============================================================
+   Attalia — Feuille de style personnalisée
+   Pour modifier les couleurs, cherche les variables ci-dessous
+   ============================================================ */
+
+/* --- Palette --- */
+:root {
+  --espresso: #2c1913;
+  --brun:     #7c6851;
+  --grege:    #9a957f;
+  --sauge:    #cadccf;
+  --menthe:   #e4fffa;
+  --parchemin:#f5f0eb;
+}
+
+/* --- Mode clair --- */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color:        #2c1913;
+  --md-primary-fg-color--light: #7c6851;
+  --md-primary-fg-color--dark:  #1a0d09;
+  --md-primary-bg-color:        #e4fffa;
+
+  --md-accent-fg-color:         #cadccf;
+  --md-accent-fg-color--transparent: #cadccf33;
+
+  --md-default-bg-color:        #f5f0eb;
+  --md-default-fg-color:        #2c1913;
+  --md-default-fg-color--light: #7c6851;
+  --md-default-fg-color--lighter: #9a957f;
+}
+
+/* --- Mode sombre --- */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:        #2c1913;
+  --md-primary-fg-color--light: #7c6851;
+  --md-primary-fg-color--dark:  #1a0d09;
+  --md-primary-bg-color:        #e4fffa;
+
+  --md-accent-fg-color:         #cadccf;
+
+  --md-default-bg-color:        #1e0f0a;
+  --md-default-fg-color:        #e4fffa;
+  --md-default-fg-color--light: #cadccf;
+  --md-default-fg-color--lighter: #9a957f;
+}
+
+/* --- Typographie --- */
+.md-content h1,
+.md-content h2,
+.md-content h3 {
+  font-family: "Lora", Georgia, serif;
+  color: var(--espresso);
+  letter-spacing: 0.02em;
+}
+
+[data-md-color-scheme="slate"] .md-content h1,
+[data-md-color-scheme="slate"] .md-content h2,
+[data-md-color-scheme="slate"] .md-content h3 {
+  color: var(--menthe);
+}
+
+/* --- Séparateur sous les titres --- */
+.md-content h2 {
+  border-bottom: 2px solid var(--sauge);
+  padding-bottom: 6px;
+}
+
+/* --- Liens --- */
+.md-content a {
+  color: var(--brun);
+  text-decoration: underline;
+  text-decoration-color: var(--sauge);
+}
+
+.md-content a:hover {
+  color: var(--espresso);
+}
+
+[data-md-color-scheme="slate"] .md-content a {
+  color: var(--sauge);
+}
+
+/* --- Citations (blockquote) --- */
+.md-content blockquote {
+  border-left: 3px solid var(--sauge);
+  background: rgba(202, 220, 207, 0.1);
+  padding: 12px 16px;
+  font-style: italic;
+  color: var(--brun);
+  border-radius: 0 8px 8px 0;
+}
+
+/* --- Tags --- */
+.md-tag {
+  background-color: var(--sauge) !important;
+  color: var(--espresso) !important;
+  border-radius: 20px;
+  font-size: 11px;
+  padding: 3px 10px;
+}
+
+/* --- Barre de recherche --- */
+.md-search__input {
+  border-radius: 20px;
+  background: rgba(202, 220, 207, 0.15);
+}
+
+/* --- Footer --- */
+.md-footer {
+  background-color: var(--espresso);
+  color: var(--menthe);
+}
